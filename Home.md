@@ -6,3 +6,5 @@ This material is intended to build on the material presented in [Foundations of 
 - introduction of additional game engine concepts.
 
 While the original course focuses on Unity, we will add exposure to Unreal Engine and (eventually) Godot Engine.
+
+Material is organized around the development of three game projects. We will examine topics related to our goals above in increasing depth as we progress. 
