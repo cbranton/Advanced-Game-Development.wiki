@@ -7,4 +7,6 @@ This material is intended to build on the material presented in [Foundations of 
 
 While the original course focuses on Unity, we will add exposure to Unreal Engine and (eventually) Godot Engine.
 
-Material is organized around the development of three game projects. We will examine topics related to our goals above in increasing depth as we progress. 
+Material is organized around the development of three game projects. We will examine topics related to our goals above in increasing depth as we progress.
+
+[Project 1   Our first 3D game using Unity [Project 1: First 3D game in Unity]] 
