@@ -1,0 +1,8 @@
+# Let's get started!
+
+This material is intended to build on the material presented in [Foundations of Game Development](https://github.com/cbranton/Foundations-of-Game-Development). The most significant additions are:
+- transition to 3D games;
+- focus on building larger games as part of a team;
+- introduction of additional game engine concepts.
+
+While the original course focuses on Unity, we will add exposure to Unreal Engine and (eventually) Godot Engine.
