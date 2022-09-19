@@ -9,4 +9,4 @@ While the original course focuses on Unity, we will add exposure to Unreal Engin
 
 Material is organized around the development of three game projects. We will examine topics related to our goals above in increasing depth as we progress.
 
-[Project-1---Our-first-3D-game-using-Unity [Project 1: First 3D game in Unity]] 
+[Project 1: First 3D game in Unity](https://github.com/cbranton/Advanced-Game-Development/wiki/Project-1---Our-first-3D-game-using-Unity) 
