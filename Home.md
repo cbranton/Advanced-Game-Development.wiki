@@ -33,7 +33,7 @@ There will be less focus on grading and more on critique. To this end, we will u
 Material is organized around the development of three game projects. We will examine topics related to our goals above in increasing depth as we progress.
 
 - [Project 1: First 3D game in Unity](https://github.com/cbranton/Advanced-Game-Development/wiki/Project-1---Our-first-3D-game-using-Unity) 
-- [Project 2: First game using Unreal Engine]()
+- [[Project 2: First game using Unreal Engine]][Project 2]
 - [Project 3: Group project]()
 
 
