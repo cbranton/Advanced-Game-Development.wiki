@@ -37,4 +37,4 @@ Material is organized around the development of three game projects. We will exa
 - [Project 3: Group project](Project-3---Group-project)
 
 
-You can also [browse by topic](./topics.md).
+You can also [browse by topic](./Topics.md).
