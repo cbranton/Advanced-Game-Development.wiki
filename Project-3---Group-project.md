@@ -1,0 +1,1 @@
+The third and final project is completed in groups, stressing team dynamics, roles, and process as the students continue to develop their skills. I generally allow students to choose the engine they prefer. So far, every team has chosen Unreal Engine.
