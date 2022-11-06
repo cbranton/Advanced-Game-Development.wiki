@@ -1,6 +1,6 @@
 # Specific Topics
 
-- [Game development process and roles](game-dev-process)
+- [Game development process and roles](gamedev-process)
     - Design
     - Art
     - Development
