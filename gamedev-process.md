@@ -159,9 +159,9 @@ Postmortem, archive plan
   - aspect-oriented
   - load profiles to manage loading and unloading
 - cameras
-    culling mask lists layers seen by a given camera
-    [Using multiple cameras](http://blog.theknightsofunity.com/using-multiple-unity-cameras-why-this-may-be-important/)
-    clear flags: depth and color buffers
+  - culling mask lists layers seen by a given camera
+  - [Using multiple cameras](http://blog.theknightsofunity.com/using-multiple-unity-cameras-why-this-may-be-important/)
+  - clear flags: depth and color buffers
 
 ## Implementation
 
